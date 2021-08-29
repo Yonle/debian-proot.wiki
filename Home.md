@@ -37,7 +37,7 @@ Or
 ## Beginner Installation
 Make sure that [xz](https://tukaani.org/xz/), [curl](https://curl.se), and [PRoot](https://proot-me.github.io) is installed at your host (Main session). Working Network connection is required in order to download Debian Container.
 
-[PulseAudio](https://en.wikipedia.org/wiki/PulseAudio) may required in your host if you want Sound Support. 
+[PulseAudio](https://en.wikipedia.org/wiki/PulseAudio) may required in both host & guest if you want Sound Support. 
 
 ### Installing debian-proot
 ```bash
