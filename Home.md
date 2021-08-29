@@ -1,5 +1,5 @@
 
-Welcome to the alpine-proot wiki!
+Welcome to the debian-proot wiki!
 Here you will find some how-to do a thing in Debian-proot.
 
 For more information related to alpine linux, Please check https://wiki.debianlinux.org. 
@@ -30,12 +30,12 @@ Or
 ```
 ## Requirement for Installation
 * Atleast [PRoot](https://proot-me.github.io) v5+ is installed in your host
-* Atleast [Bash](https://www.gnu.org/software/bash/) 5.x installed
-* Atleast [libcurl](https://curl.se/libcurl/) is installed.
+* Atleast [curl](https://curl.se) is installed.
+* Atleast [xz](https://tukaani.org/xz/) is installed.
 * A working Internet Connection
 
 ## Beginner Installation
-Make sure that [bash](https://www.gnu.org/software/bash), [curl](https://curl.se), and [PRoot](https://proot-me.github.io) is installed at your host (Main session). Working Network connection is required in order to download Debian Container.
+Make sure that [xz](https://tukaani.org/xz/), [curl](https://curl.se), and [PRoot](https://proot-me.github.io) is installed at your host (Main session). Working Network connection is required in order to download Debian Container.
 
 [PulseAudio](https://en.wikipedia.org/wiki/PulseAudio) may required in your host if you want Sound Support. 
 
